@@ -16,6 +16,10 @@ And it (for now) has clean/ears blade, clean/ears/v-shape guard and clean/double
 <details> 
 <summary>Craft patterns: zwei, halberd</summary>
 
+Weapon heads/guards are smithed on anvil from metal ingots (possible variants by default "tinbronze", "bismuthbronze", "blackbronze", "silver", "iron", "meteoriciron", "steel")
+Hilts recipes can be found in in-game recipe list.
+
+
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/b5103f4d-2acd-450a-b91b-24fd91816075.png"  width="200" height="300">
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/9d2a6427-b260-436d-b430-20350b0078fb.png"  width="200" height="300">
 
