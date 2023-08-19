@@ -25,6 +25,8 @@ Hilts recipes can be found in in-game recipe list.
 
 </details>
 
+Now only zwei and halberd re-added.
+Default smith recipes for weapon heads will be removed.
 
 
 
