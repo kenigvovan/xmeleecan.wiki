@@ -17,6 +17,8 @@ And it (for now) has clean/ears blade, clean/ears/v-shape guard and clean/double
 <summary>Craft patterns: zwei, halberd</summary>
 
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/b5103f4d-2acd-450a-b91b-24fd91816075.png"  width="200" height="300">
+<img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/9d2a6427-b260-436d-b430-20350b0078fb.png"  width="200" height="300">
+
 </details>
 
 
