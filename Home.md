@@ -4,9 +4,10 @@ grip and blade to combine them in crafting grid. Here it almost the same, but di
 can have few different models, not only material it was made of.
 
 If we take zwei as example, it's craft requires blade, guard and hilt.
+And it (for now) has clean/ears blade, clean/ears/v-shape guard and clean/double hilt.
 
 <details> 
-<summary>1.Clean blade, ears guard, clean hilt, 2.ears blade, v-shape guard, double hilt, 3.ears blade, clean guard, double hilt</summary>
+<summary>1.Clean blade, ears guard, clean hilt<br> 2.ears blade, v-shape guard, double hilt<br> 3.ears blade, clean guard, double hilt</summary>
 
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/e69b816e-b582-4b1d-8ea0-3943bea02b65.png"  width="600" height="300">
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/31c1664d-19f2-42b3-a9e0-87b495375cc3.png"  width="600" height="300">
