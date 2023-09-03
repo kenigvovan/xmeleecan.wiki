@@ -21,6 +21,7 @@ And it (for now) has clean/ears blade, clean/ears/v-shape guard and clean/double
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/9d2a6427-b260-436d-b430-20350b0078fb.png"  width="200" height="300">
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/37fc4372-314a-4aff-af37-ea6f1bdb598e.png"  width="200" height="300">
 <img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/4674b16b-b599-4625-8e45-58207df51566.png"  width="200" height="300">
+<img src="https://github.com/kenigvovan/xmeleecan/assets/37613808/b7fdfd89-6450-4d99-93bc-9fc71d185d0c.png"  width="200" height="300">
 </details>
 
 Weapon heads/guards are smithed on anvil from metal ingots (possible variants by default "tinbronze", "bismuthbronze", "blackbronze", "silver", "iron", "meteoriciron", "steel")
